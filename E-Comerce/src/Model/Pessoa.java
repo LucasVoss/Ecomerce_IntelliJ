@@ -67,6 +67,14 @@ public abstract class Pessoa {
     public void setGenero(String genero) {
         this.genero = genero;
     }
+
+    public Endereco getEndereco() {
+        return endereco;
+    }
+
+    public void setEndereco(Endereco endereco) {
+        this.endereco = endereco;
+    }
 }
 
 

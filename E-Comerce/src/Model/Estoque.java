@@ -12,6 +12,22 @@ public class Estoque {
         this.produto = produto;
     }
 
+    public boolean entrada (int quantidadeEntrada){
+        if (quantidadeEntrada <= 0){
+            return false;
+        }
+        Qtd = Qtd + quantidadeEntrada;
+        return true;
+    }
+
+    public boolean saida(int quantidadeSaida){
+        if (quantidadeSaida > quantidadeSaida){
+            return false;
+        }
+        Qtd = Qtd - quantidadeSaida;
+        return true;
+    }
+
     public Produto getProduto() {
         return produto;
     }
